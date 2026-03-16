@@ -8,7 +8,7 @@ export default defineConfig({
   title: 'portfolio',
 
   projectId: 'pkgq1odc',
-  dataset: 'production',
+  dataset: 'staging',
 
   plugins: [structureTool(), visionTool()],
 
